@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #e9d5ff, #fbcfe8, #fde68a);
+}
+
+/* Main mobile container */
+.container {
+  width: 100%;
+  max-width: 420px;
+  height: 90vh;
+
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+
+  border-radius: 28px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  padding: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Chat area */
+.chat-box {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-y: auto;
+}
+
+/* Message bubbles base */
+.user,
+.ai {
+  max-width: 75%;
+  padding: 14px 18px;
+  font-size: 14px;
+  line-height: 1.6;
+  border-radius: 22px;
+  animation: fadeIn 0.2s ease-in-out;
+  word-wrap: break-word;
+}
+
+/* User bubble (purple gradient) */
+.user {
+  align-self: flex-end;
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  color: white;
+  border-bottom-right-radius: 8px;
+  box-shadow: 0 8px 25px rgba(168, 85, 247, 0.4);
+}
+
+/* AI bubble (soft glass white) */
+.ai {
+  align-self: flex-start;
+  background: rgba(255, 255, 255, 0.6);
+  color: #111827;
+  border-bottom-left-radius: 8px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Input section */
+.input-box {
+  padding: 16px;
+  display: flex;
+  gap: 10px;
+  
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+.input-box input {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-box input::placeholder {
+  color: #6b7280;
+}
+
+.input-box button {
+  padding: 10px 16px;
+  border-radius: 18px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  color: white;
+  transition: 0.2s ease;
+}
+
+.input-box button:hover {
+  transform: scale(1.05);
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scrollbar hide */
+.chat-box::-webkit-scrollbar {
+  width: 0;
+}

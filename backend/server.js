@@ -1,7 +1,6 @@
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
-import OpenAI from "openai";
 import axios from "axios";
 
 dotenv.config();
@@ -26,7 +25,7 @@ app.post("/chat", async (req, res) => {
         messages: [
           {
             role: "system",
-            content: "Don't mention that you are an AI model. Just act like a human",
+            content: "Don't mention that you are an AI model. Just act like a human. Don't add P.S. at the end of your messages.",
           },
           {
             role: "user",

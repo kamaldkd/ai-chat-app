@@ -4,7 +4,6 @@ import "./App.css";
 import ReactMarkdown from "react-markdown";
 import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";
 import { oneDark } from "react-syntax-highlighter/dist/esm/styles/prism";
-
 function App() {
   const [message, setMessage] = useState("");
   const [chat, setChat] = useState([]);

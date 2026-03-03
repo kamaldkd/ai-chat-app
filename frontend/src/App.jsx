@@ -34,7 +34,6 @@ function App() {
   return (
     <div className="container">
       <h1>AI Chat App</h1>
-
       <div className="chat-box">
         {chat.map((msg, index) => (
           <div key={index} className={msg.role}>
